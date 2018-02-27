@@ -14,4 +14,4 @@ For the second event , provided the first person has a birth day, if it is to be
 For a class of n students , it would be 
 
 
-<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{364}{365}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{365}{365}\times\frac{364}{365}\times\frac{363}{365}........\times\frac{(365-(n-1)}{365}" title="prob1ans" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{365}{365}\times\frac{364}{365}\times\frac{363}{365}........\times\frac{(365-(n-1))}{365}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{365}{365}\times\frac{364}{365}\times\frac{363}{365}........\times\frac{(365-(n-1))}{365}" title="prob1ans" /></a>
