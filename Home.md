@@ -5,14 +5,11 @@ Total number of days =365 (considering it as non leap year)
 
 The first person has the option to have any available day to be his birthday.
   So the probability for the first event (1st person has unique birthday)
- 
-         ![](https://github.com/maniBay6/prob/blob/master/prob1step1.gif)
-
-
+![](_https://github.com/maniBay6/prob/blob/master/prob1step1.gif_)  
 For the second event , provided the first person has a birth day, if it is to be different from the first person
 
-           ![](https://github.com/maniBay6/prob/blob/master/prob1step2.gif)
-
+![](https://github.com/maniBay6/prob/blob/master/prob1step2.gif)
+                   
 For a class of n students , it would be 
 
-             ![](https://github.com/maniBay6/prob/blob/master/prob1ans.gif)
+![](https://github.com/maniBay6/prob/blob/master/prob1ans.gif)
