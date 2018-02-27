@@ -10,4 +10,5 @@ The first person has the option to have any available day to be his birthday.
 For the second event , provided the first person has a birth day, if it is to be different from the first person
             =364/365
 For a class of n students , it would be 
+
 ![](https://github.com/maniBay6/prob/blob/master/CodeCogsEqn.gif)
