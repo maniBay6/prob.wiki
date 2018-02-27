@@ -14,3 +14,5 @@ For the second event , provided the first person has a birth day, if it is to be
 For a class of n students , it would be 
 
 ![](https://github.com/maniBay6/prob/blob/master/prob1ans.gif)
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{364}{365}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{364}{365}" title="\frac{364}{365}" /></a>
