@@ -11,4 +11,4 @@ For the second event , provided the first person has a birth day, if it is to be
             =364/365
 For a class of n students , it would be 
 
-![](https://github.com/maniBay6/prob/blob/master/CodeCogsEqn.gif)
+![](https://github.com/maniBay6/prob/blob/master/CodeCogsEqn.gif)> \frac{365}{365}\times \frac{364}{365}\times\frac{363}{365}\times\frac{362}{365}\times....\times\frac{365-(n-1)}{365}
