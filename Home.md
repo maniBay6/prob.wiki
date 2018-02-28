@@ -1,5 +1,5 @@
 
-####Prob1 What is the probability that is a class of n students no two students have the same birthday?
+#### Prob1 What is the probability that is a class of n students no two students have the same birthday?
 
 Total number of days =365 (considering it as non leap year) 
 
@@ -17,10 +17,10 @@ For a class of n students , it would be
 <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{365}{365}\times\frac{364}{365}\times\frac{363}{365}........\times\frac{(365-(n-1))}{365}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{365}{365}\times\frac{364}{365}\times\frac{363}{365}........\times\frac{(365-(n-1))}{365}" title="prob1ans" /></a>
 
 
-####Prob2   In how many (distinguishable) ways can the letters in the word “PEPPER” be rearranged?
+#### Prob2   In how many (distinguishable) ways can the letters in the word “PEPPER” be rearranged?
 
  There are 7 Characters in the word "PEPPER".
- The number of combinations possible =
+    The number of combinations possible =
 <a href="https://www.codecogs.com/eqnedit.php?latex=7\times6\times5\times4\times3\times2\times1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?7\times6\times5\times4\times3\times2\times1" title="prob2step1" /></a>
 
 
