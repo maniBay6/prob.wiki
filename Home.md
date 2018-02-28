@@ -1,3 +1,4 @@
+http://www.math.sjsu.edu/~bremer/Teaching/Math163/LectureNotes/Lecture01.pdf
 
 #### Prob1:  What is the probability that is a class of n students no two students have the same birthday?
 
