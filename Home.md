@@ -1,5 +1,5 @@
 
-## What is the probability that is a class of n students no two students have the same birthday?
+#### What is the probability that is a class of n students no two students have the same birthday?
 
 Total number of days =365 (considering it as non leap year) 
 
@@ -15,3 +15,8 @@ For a class of n students , it would be
 
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{365}{365}\times\frac{364}{365}\times\frac{363}{365}........\times\frac{(365-(n-1))}{365}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{365}{365}\times\frac{364}{365}\times\frac{363}{365}........\times\frac{(365-(n-1))}{365}" title="prob1ans" /></a>
+
+
+####  In how many (distinguishable) ways can the letters in the word “PEPPER”
+be rearranged?
+
