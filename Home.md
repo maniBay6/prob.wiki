@@ -21,7 +21,6 @@ For a class of n students , it would be
 
  There are 7 Characters in the word "PEPPER".
 
-    The number of combinations possible =
+The number of combinations possible =
 <a href="https://www.codecogs.com/eqnedit.php?latex=7\times6\times5\times4\times3\times2\times1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?7\times6\times5\times4\times3\times2\times1" title="prob2step1" /></a>
 
-<math display="block">\text{geometric series:}\quad \sum_{i=0}^\infty 2^{-i}=2 </math>
