@@ -24,3 +24,7 @@ For a class of n students , it would be
 The number of combinations possible =
 <a href="https://www.codecogs.com/eqnedit.php?latex=7\times6\times5\times4\times3\times2\times1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?7\times6\times5\times4\times3\times2\times1" title="prob2step1" /></a>
 
+Since character P repeats 3 times.  it creates 3!(<a href="https://www.codecogs.com/eqnedit.php?latex=\times3\times2\times1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\times3\times2\times1" title="prob2step2" /></a>) times duplicates
+
+Similarly, for E ,it is 2! (<a href="https://www.codecogs.com/eqnedit.php?latex=times2\times1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\times2\times1" title="prob2step3" /></a>)times
+  
