@@ -1,6 +1,6 @@
 http://www.math.sjsu.edu/~bremer/Teaching/Math163/LectureNotes/Lecture01.pdf
 http://stat.wharton.upenn.edu/~pengyuan/stat430/notes/Lecturenotes2.pdf
-http://opencourse.ncyu.edu.tw/ncyu/file.php/24/02-Combination.pdf
+http://opencourse.ncyu.edu.tw/ncyu/course/view.php?id=24
 
 #### Prob1:  What is the probability that is a class of n students no two students have the same birthday?
 
