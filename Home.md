@@ -57,5 +57,27 @@ So non consecutive D be
           DFFD
           DFDF
           FDFD
+        Similarly if there are more Fs  say 3Fs
+ then
+          DFFFD
+          DFFDF
+          DFDFF
+          FDFFD
+          FDFDF
+          FFDFD
+         
+For our use case
+  
+  4D's and 8F's
+
+  at pos1    DFDFDFDFs
+     2  FDFDFDFDF..
+     3  FFDFDFDFDF..
+    upto 8 
+   
+   DFFDFDFDF...
+   DFDFFDFDF   
+
+      
          
       
