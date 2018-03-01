@@ -32,3 +32,30 @@ Similarly, for E ,it is 2! (<a href="https://www.codecogs.com/eqnedit.php?latex=
 So the unique combinations would be =<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{7\times6\times5\times4\times3\times2\times1}{(3\times2\times1)\times(2\times1)}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{7\times6\times5\times4\times3\times2\times1}{(3\times2\times1)\times(2\times1)}" title="prob2step1" /></a> 
   
 #### Prob 3 :  Consider a set of 12 antennas of which 4 are defective and 8 are functional.Assume that all the defective antennas and all the functional antennas are indistinguishable from each other. How many linear orderings are there in which no two defective antennas are consecutive?
+
+Let's call the functional antennas as "F" and defective as "D".
+        if there are 2 Fs and  2 Ds
+then possible combinations  4!
+            F1F2D1D2
+            F1F2D2D1
+            F1D1F1D2
+            F1D1F2D2
+            F1D2F1D1
+            F1D2D1F2
+            ...
+          So 4*3*2*1= 24
+Removing the order
+           FFDD
+           FDFD
+           FDDF
+           DFFD 
+           DFDF
+           DDFF
+          
+Unique would be 6 ie 24/(2!2!).
+So non consecutive D be
+          DFFD
+          DFDF
+          FDFD
+         
+      
