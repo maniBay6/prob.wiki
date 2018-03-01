@@ -85,8 +85,8 @@ Suppose there are a total of 7 antennas, 2 of which are bad. That means n=7, m=2
 __ G __ G __ G __ G __ G __
 
 Each of the places where there's a line is an available spot for one (and no more than one!) bad antenna. Do you see how there are six available spots? That's n−m+1.
-n-m+1Cm
 
+<a href="https://www.codecogs.com/eqnedit.php?latex=\binom{n-m+1}{m}{(3\times2\times1)\times(2\times1)}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\binom{n-m+1}{m}" title="prob3step1" /></a> 
       
          
       
