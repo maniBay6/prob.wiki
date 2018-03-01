@@ -35,50 +35,50 @@ So the unique combinations would be =<a href="https://www.codecogs.com/eqnedit.p
   
 #### Prob 3 :  Consider a set of 12 antennas of which 4 are defective and 8 are functional.Assume that all the defective antennas and all the functional antennas are indistinguishable from each other. How many linear orderings are there in which no two defective antennas are consecutive?
 
-Let's call the functional antennas as "F" and defective as "D".
-        if there are 2 Fs and  2 Ds
-then possible combinations  4!
-            F1F2D1D2
-            F1F2D2D1
-            F1D1F1D2
-            F1D1F2D2
-            F1D2F1D1
-            F1D2D1F2
-            ...
-          So 4*3*2*1= 24
-Removing the order
-           FFDD
-           FDFD
-           FDDF
-           DFFD 
-           DFDF
-           DDFF
+******Let's call the functional antennas as "F" and defective as "D".******
+        ******if there are 2 Fs and  2 Ds******
+******then possible combinations  4!******
+            ******F1F2D1D2******
+            ******F1F2D2D1******
+            ******F1D1F1D2******
+            ******F1D1F2D2******
+            ******F1D2F1D1******
+            ******F1D2D1F2******
+            ******...******
+          ******So 4*3*2*1= 24******
+******Removing the order******
+           ******FFDD******
+           ******FDFD******
+           ******FDDF******
+           ******DFFD ******
+           ******DFDF******
+           ******DDFF******
           
-Unique would be 6 ie 24/(2!2!).
-So non consecutive D be
-          DFFD
-          DFDF
-          FDFD
-        Similarly if there are more Fs  say 3Fs
- then
-          DFFFD
-          DFFDF
-          DFDFF
-          FDFFD
-          FDFDF
-          FFDFD
+******Unique would be 6 ie 24/(2!2!).******
+******So non consecutive D be******
+          ******DFFD******
+          ******DFDF******
+          ******FDFD******
+        ******Similarly if there are more Fs  say 3Fs******
+ ******then******
+          ******DFFFD******
+          ******DFFDF******
+          ******DFDFF******
+          ******FDFFD******
+          ******FDFDF******
+          ******FFDFD******
          
-For our use case
+******For our use case******
   
-  4D's and 8F's
+  ******4D's and 8F's******
 
-  at pos1    DFDFDFDFs
-     2  FDFDFDFDF..
-     3  FFDFDFDFDF..
-    upto 8 
+  ******at pos1    DFDFDFDFs******
+     ******2  FDFDFDFDF..******
+     ******3  FFDFDFDFDF..******
+    ******upto 8 ******
    
-   DFFDFDFDF...
-   DFDFFDFDF   
+   ******DFFDFDFDF...******
+   ******DFDFFDFDF   ******
 
 ans
 Suppose there are a total of 7 antennas, 2 of which are bad. That means n=7, m=2, so the number of good antennas is n−m=5. We line up the five good ones, and ask where the bad ones can go:
