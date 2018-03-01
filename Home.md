@@ -1,4 +1,5 @@
 http://www.math.sjsu.edu/~bremer/Teaching/Math163/LectureNotes/Lecture01.pdf
+http://stat.wharton.upenn.edu/~pengyuan/stat430/notes/Lecturenotes2.pdf
 
 #### Prob1:  What is the probability that is a class of n students no two students have the same birthday?
 
@@ -77,6 +78,14 @@ For our use case
    
    DFFDFDFDF...
    DFDFFDFDF   
+
+ans
+Suppose there are a total of 7 antennas, 2 of which are bad. That means n=7, m=2, so the number of good antennas is n−m=5. We line up the five good ones, and ask where the bad ones can go:
+
+__ G __ G __ G __ G __ G __
+
+Each of the places where there's a line is an available spot for one (and no more than one!) bad antenna. Do you see how there are six available spots? That's n−m+1.
+n-m+1Cm
 
       
          
